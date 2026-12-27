@@ -1,0 +1,9 @@
+ICU Length of Stay Prediction
+Copyright (c) 2026 Razvan-Claudiu Cosma
+
+The license in LICENSE does not cover the following material,
+which keeps its own terms.
+
+MIMIC-III data
+Not included in this repository. Access is granted by PhysioNet:
+https://physionet.org/content/mimiciii/1.4/
